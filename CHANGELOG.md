@@ -1,1 +1,2 @@
 - 2019-08-26: Clean up unused imports
+- 2019-08-27: Update dependencies
